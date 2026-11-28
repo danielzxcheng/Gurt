@@ -1,0 +1,120 @@
+{
+  "currentBranch" : "feature-branch",
+  "currentHeadId" : "b3f9fc0",
+  "orderedCommits" : [ "350ec43", "94f6aed", "b3f9fc0", "d3eff69", "2e0b3ab", "f33ef70", "28e71b2" ],
+  "commits" : {
+    "f33ef70" : {
+      "message" : "Testing commit",
+      "timeCreated" : "2026-01-16 17:14:50",
+      "author" : "Vyas G. Rao",
+      "branchName" : "testing-branch",
+      "parents" : [ "2e0b3ab" ],
+      "snapshot" : {
+        "yogurt.md" : "yo: gurt\ntesting12",
+        "demo_file.txt" : "demo file stuff\ndemo123\n\nI wrote this message in the second main commit\n\nI am writing this message in the third commit, this time in feature branch",
+        "Folder\\testing.txt" : "testing123\n123",
+        "Folder\\HelloWorld.py" : "print(\"Hello, World!\")",
+        "Feature_file.odo" : "i am implementing a feature"
+      }
+    },
+    "94f6aed" : {
+      "message" : "Changed demo file, added testing.txt",
+      "timeCreated" : "2026-01-16 17:03:01",
+      "author" : "Zixuan Cheng",
+      "branchName" : "main",
+      "parents" : [ "350ec43" ],
+      "snapshot" : {
+        "demo_file.txt" : "demo file stuff\ndemo123\n\nI wrote this message in the second main commit",
+        "Folder\\testing.txt" : "testing123\n123",
+        "Folder\\HelloWorld.py" : "print(\"Hello, World!\")"
+      }
+    },
+    "28e71b2" : {
+      "message" : "Another testing commit",
+      "timeCreated" : "2026-01-16 17:15:19",
+      "author" : "Vyas G. Rao",
+      "branchName" : "branch 4",
+      "parents" : [ "2e0b3ab" ],
+      "snapshot" : {
+        "yogurt.md" : "yo: gurt\ntesting12",
+        "demo_file.txt" : "demo file stuff\ndemo123\n\nI wrote this message in the second main commit\n\nI am writing this message in the third commit, this time in feature branch",
+        "Folder\\testing.txt" : "testing123\n123",
+        "Folder\\HelloWorld.py" : "print(\"Hello, World!\")",
+        "Feature_file.odo" : "i am implementing a feature"
+      }
+    },
+    "350ec43" : {
+      "message" : "Initial Commit",
+      "timeCreated" : "2026-01-16 17:02:23",
+      "author" : "Zixuan Cheng",
+      "branchName" : "main",
+      "parents" : [ null ],
+      "snapshot" : {
+        "demo_file.txt" : "demo file stuff\ndemo123",
+        "Folder\\HelloWorld.py" : "print(\"Hello, World!\")"
+      }
+    },
+    "d3eff69" : {
+      "message" : "Added 'yogurt' and changed 'demo file'",
+      "timeCreated" : "2026-01-16 17:08:15",
+      "author" : "Vyas G. Rao",
+      "branchName" : "main",
+      "parents" : [ "94f6aed" ],
+      "snapshot" : {
+        "yogurt.md" : "yo: gurt\ntesting12",
+        "demo_file.txt" : "demo file stuff\ndemo123\n\nI wrote this message in the second main commit\n\nI am writing this message in the fourt commit, now in main",
+        "Folder\\testing.txt" : "testing123\n123",
+        "Folder\\HelloWorld.py" : "print(\"Hello, World!\")"
+      }
+    },
+    "b3f9fc0" : {
+      "message" : "Added feature file and change demo file",
+      "timeCreated" : "2026-01-16 17:04:44",
+      "author" : "Zixuan Cheng",
+      "branchName" : "feature-branch",
+      "parents" : [ "94f6aed" ],
+      "snapshot" : {
+        "demo_file.txt" : "demo file stuff\ndemo123\n\nI wrote this message in the second main commit\n\nI am writing this message in the third commit, this time in feature branch",
+        "Folder\\testing.txt" : "testing123\n123",
+        "Folder\\HelloWorld.py" : "print(\"Hello, World!\")",
+        "Feature_file.odo" : "i am implementing a feature"
+      }
+    },
+    "2e0b3ab" : {
+      "message" : "Merge branch 'feature-branch' into main",
+      "timeCreated" : "2026-01-16 17:12:12",
+      "author" : "Zixuan Cheng",
+      "branchName" : "main",
+      "parents" : [ "d3eff69", "b3f9fc0" ],
+      "snapshot" : {
+        "yogurt.md" : "yo: gurt\ntesting12",
+        "demo_file.txt" : "demo file stuff\ndemo123\n\nI wrote this message in the second main commit\n\nI am writing this message in the third commit, this time in feature branch",
+        "Folder\\testing.txt" : "testing123\n123",
+        "Folder\\HelloWorld.py" : "print(\"Hello, World!\")",
+        "Feature_file.odo" : "i am implementing a feature"
+      }
+    }
+  },
+  "branches" : {
+    "feature-branch" : {
+      "number" : 1,
+      "commitId" : "b3f9fc0"
+    },
+    "testing-branch" : {
+      "number" : 4,
+      "commitId" : "f33ef70"
+    },
+    "main" : {
+      "number" : 0,
+      "commitId" : "2e0b3ab"
+    },
+    "branch 4" : {
+      "number" : 3,
+      "commitId" : "28e71b2"
+    },
+    "another branch" : {
+      "number" : 2,
+      "commitId" : "2e0b3ab"
+    }
+  }
+}
